@@ -1,0 +1,6 @@
+{
+  "name": "SIMKOPD Provinsi Gorontalo",
+  "description": "Sistem Informasi Penilaian Kematangan Organisasi Perangkat Daerah — Biro Organisasi Sekretariat Daerah Provinsi Gorontalo",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
